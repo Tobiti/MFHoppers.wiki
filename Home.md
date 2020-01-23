@@ -1,0 +1,1 @@
+![](https://www.spigotmc.org/data/resource_icons/58/58370.jpg?1543432125)
