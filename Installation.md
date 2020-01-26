@@ -1,3 +1,4 @@
+![](https://i.imgur.com/tDHKg12.png)
 ### Resource Page
 
 Our resource page is on the SpigotMC site, to visit our resource page, please [click here](https://www.spigotmc.org/resources/mf-hoppers-multi-functional-hoppers.58370/).
