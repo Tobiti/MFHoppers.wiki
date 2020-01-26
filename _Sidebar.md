@@ -1,6 +1,6 @@
 ## Navigation
 
 * [Home](/Tobiti/MFHoppers/wiki)
-* [Installation](/Tobiti/MFHoppers/wiki/Installation)
 
-### Setting up MFHoppers
+### Setting up MFHopper
+* [Installation](/Tobiti/MFHoppers/wiki/Installation)
