@@ -9,3 +9,29 @@
   * [Resource Page](/Tobiti/MFHoppers/wiki/Installation#resource-page)
   * [Dependencies](/Tobiti/MFHoppers/wiki/Installation#dependencies)
   * [Installation Troubleshooting](/Tobiti/MFHoppers/wiki/Installation#installation-troubleshooting)
+* [Global Options]()
+  * [Saving]
+  * [Linked Containers]
+  * [Head Hunter]
+  * [Collection Settings]
+  * [Sell Options]
+* [Hopper Options]()
+  * [Name/Lore/Titles]()
+  * [Hopper Functionality Settings]()
+  * [Linked Container Settings]()
+  * [Sell Settings]()
+* [Grind Hopper]()
+  * [Mob Settings]()
+  * [Damage Options]()
+  * [Convert Settings]()
+* [Mob/Crop Hopper Settings]()
+  * [Crops/Drops Settings]()
+* [Break Hopper Settings]()
+  * [Particle Settings]()
+  * [Break Settings]()
+  * [Collection Settings]()
+  * [Price Settings (For Upgradable Hoppers)]
+
+
+
+
