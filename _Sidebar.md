@@ -10,11 +10,11 @@
   * [Dependencies](/Tobiti/MFHoppers/wiki/Installation#dependencies)
   * [Installation Troubleshooting](/Tobiti/MFHoppers/wiki/Installation#installation-troubleshooting)
 * [Global Options]()
-  * [Saving]
-  * [Linked Containers]
-  * [Head Hunter]
-  * [Collection Settings]
-  * [Sell Options]
+  * [Saving]()
+  * [Linked Containers]()
+  * [Head Hunter]()
+  * [Collection Settings]()
+  * [Sell Options]()
 * [Hopper Options]()
   * [Name/Lore/Titles]()
   * [Hopper Functionality Settings]()
@@ -30,7 +30,7 @@
   * [Particle Settings]()
   * [Break Settings]()
   * [Collection Settings]()
-  * [Price Settings (For Upgradable Hoppers)]
+  * [Price Settings (For Upgradable Hoppers)]()
 
 
 
