@@ -1,7 +1,7 @@
 ## Navigation
 
 * [Home](/Tobiti/MFHoppers/wiki)
-* [What is MFHoppers?](/Tobiti/MFHoppers/wiki/mfhoppers-info)
+* [What is MFHoppers?](/Tobiti/MFHoppers/wiki/What-is-MFHoppers%3F)
 
 
 ### Setting up MFHopper
