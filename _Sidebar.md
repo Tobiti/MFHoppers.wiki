@@ -32,6 +32,13 @@
   * [Collection Settings]()
   * [Price Settings (For Upgradable Hoppers)]()
 
+### Usage
+* [Where to Place Hoppers]()
+* [Converting Grind Hoppers]()
+* [Linking Containers]()
+* [Upgrading Break Hoppers]()
+* [Commands]()
+* [Permissions]()
 
 
 
