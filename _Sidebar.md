@@ -9,7 +9,7 @@
   * [Resource Page](/Tobiti/MFHoppers/wiki/Installation#resource-page)
   * [Dependencies](/Tobiti/MFHoppers/wiki/Installation#dependencies)
   * [Installation Troubleshooting](/Tobiti/MFHoppers/wiki/Installation#installation-troubleshooting)
-* [Global Options]()
+* [Global Options](/Tobiti/MFHoppers/wiki/Global_Options)
   * [Saving]()
   * [Linked Containers]()
   * [Head Hunter]()
