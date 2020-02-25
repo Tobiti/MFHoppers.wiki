@@ -1,0 +1,13 @@
+![](https://i.imgur.com/tPr8MAh.png)
+
+### Auto Save Plugin (Prevents data loss on crashes)
+```
+saveEvery: 60
+```
+
+On an event of a server crash, having your data kept is something that is absolutely necessary. We have implemented an auto save system that will ensure that your plugin will save every (x) seconds to ensure that all data is saved, even on a crash.
+
+**VALUE IS IN SECONDS!**
+
+***
+
