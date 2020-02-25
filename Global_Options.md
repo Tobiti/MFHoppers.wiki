@@ -1,4 +1,5 @@
 ![](https://i.imgur.com/tPr8MAh.png)
+In this specific wiki, you'll find options that are not in the **Hopper** configuration settings!
 
 ### Auto Save Plugin (Prevents data loss on crashes)
 ```
@@ -11,3 +12,8 @@ On an event of a server crash, having your data kept is something that is absolu
 
 ***
 
+### Linked Containers
+```
+EnableLinkedContainerRenaming: true
+LinkedContainer: "&7Linked &b%name%"
+allowMultipleHoppersToLinkOneContainer: false```
