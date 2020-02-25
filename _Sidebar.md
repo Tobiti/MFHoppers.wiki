@@ -12,7 +12,7 @@
 * [Global Options](/Tobiti/MFHoppers/wiki/Global_Options)
   * [Saving]()
   * [Linked Containers]()
-  * [Head Hunter]()
+  * [Third Party Plugin Support]()
   * [Collection Settings]()
   * [Sell Options]()
 * [Hopper Options](/Tobiti/MFHoppers/wiki/Hopper_Options)
