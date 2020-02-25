@@ -4,17 +4,17 @@ So, you've just heard about MFH and are wondering what the plugins **actually** 
 
 ***
 
-### Features
+## Features
 There are multiple features that come with MF Hoppers, that you're able to explore and use. 
 
-#### Hopper Types:
+### Hopper Types:
 
-**Grind Hopper** - Teleport a specific mob to the hopper (mob has to be in the chunk), and kill the mob
-**Crop Hopper** - Collects specific crops in the chunk
-**Mob Hopper** - Collects specific mob drops in the chunk
-**Break Hopper** - This hopper will automatically mine blocks about the hopper for you! 
+**Grind Hopper** - Teleport a specific mob to the hopper (mob has to be in the chunk), and kill the mob<br>
+**Crop Hopper** - Collects specific crops in the chunk<br>
+**Mob Hopper** - Collects specific mob drops in the chunk<br>
+**Break Hopper** - This hopper will automatically mine blocks about the hopper for you! <br>
 
-#### Other MF Hopper Features:
+### Other MF Hopper Features:
 
 * Break Particles
 * Fast and Efficient
