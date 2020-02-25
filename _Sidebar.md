@@ -15,7 +15,7 @@
   * [Head Hunter]()
   * [Collection Settings]()
   * [Sell Options]()
-* [Hopper Options]()
+* [Hopper Options](/Tobiti/MFHoppers/wiki/Hopper_Options)
   * [Name/Lore/Titles]()
   * [Hopper Functionality Settings]()
   * [Linked Container Settings]()
