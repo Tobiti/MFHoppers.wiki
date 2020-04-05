@@ -17,3 +17,12 @@ On an event of a server crash, having your data kept is something that is absolu
 EnableLinkedContainerRenaming: true
 LinkedContainer: "&7Linked &b%name%"
 allowMultipleHoppersToLinkOneContainer: false```
+
+***
+
+### Third-Party Plugin Support
+
+#### WildStacker
+MFHoppers supports WildStacker. WildStacker is an efficient stacking plugin in which is supported for when using all the hoppers.
+
+For errors involved with WildStacker, contact them (https://discordapp.com/invite/2VZE3ZF)[here] before contacting us.
