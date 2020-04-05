@@ -13,6 +13,11 @@ On an event of a server crash, having your data kept is something that is absolu
 ***
 
 ### Linked Containers
+
+`EnableLinkedContainerRenaming` - Set whether to allow linked containers to be renamed or not
+`LinkedContainer` - Set the Linked Container name
+`allowMultipleHoppersToLinkOneContainer` - Set to allow more than one hoppers to link to one container
+
 ```
 EnableLinkedContainerRenaming: true
 LinkedContainer: "&7Linked &b%name%"
@@ -23,23 +28,40 @@ allowMultipleHoppersToLinkOneContainer: false
 
 ### Third-Party Plugin Support
 
-#### WildStacker
-MFHoppers supports WildStacker. WildStacker is an efficient stacking plugin in which is supported for when using all the hoppers.
+MFHoppers support numerous of third-party plugins, they are:
 
-**NOTE:** WildStacker is a premium plugin!
+* WildStacker 
+* ShopGUI+
+* DropEdit
+* HeadHunter 
+* SSB2
+* WildChests
+* Helix
+* BeastCore
+* DropEdit2
+* CustomDrops
+* BlockGenerator
 
-For errors involved with WildStacker, contact them [here](https://discordapp.com/invite/2VZE3ZF) before contacting us.
+If you are interested in suggesting a plugin to be supported, please visit our discord: [click here](https://discord.gg/cKFZQ7s)
 
----
+***
 
-#### ShopGUI+
-MFHoppers supports ShopGUI+ for a sell type, in your configuration, be sure to enable this option by setting the sellOption system to true.
+### Collections Settings
+Change options for Hoppers that collect (Crop, Mob, etc.)
 
-**NOTE:** ShopGUI+ is a premium plugin!
+`CollectAlreadyDroppedItems` - Set whether to allow hoppers to collect items that were already on the ground
+`CollectItemsEvery` - Set the interval to which when the hoppers will collect. This option is in **seconds**! (e.g. Setting the interval to 5, will have set the collect setting to every 5 seconds)
+
+***
+
+### Sell Option
+
+MFHoppers has two sell options that you are able to choose from, these are the `builtIn` system, and `ShopGUI+`. 
+
+**NOTE**: You must have the ShopGUI+ plugin installed before setting this option. View the resource page on spigot (here)[https://www.spigotmc.org/resources/shopgui-1-7-1-15.6515/)
 
 ```
-sellOptions:
-  system: ShopGUIPlus
+CollectAlreadyDroppedItems: true 
+CollectItemsEvery: 3
 ```
 
-For errors involved with WildStacker, contact them [here](https://discordapp.com/invite/2VZE3ZF) before contacting us.
