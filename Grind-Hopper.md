@@ -23,6 +23,13 @@
    stack-kill: 0
    time: 10
 ```
+`isAuto` - Set whether it should auto kill
+`isGlobal` - Set to teleport any mob to the hopper
+
+```
+   isAuto: true
+   isGlobal: false
+```
 
 ***
 
