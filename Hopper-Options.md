@@ -62,7 +62,7 @@ Hoppers:
 
 ### Sell Settings
 
-`sellEvery` - Set the interval for when the hopper should sell
+`sellEvery` - Set the interval for when the hopper should sell<br>
 `sellAmount` - Set the amount of items should be sold at each sell
 
 ```
