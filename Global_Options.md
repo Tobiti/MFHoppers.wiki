@@ -52,16 +52,17 @@ Change options for Hoppers that collect (Crop, Mob, etc.)
 `CollectAlreadyDroppedItems` - Set whether to allow hoppers to collect items that were already on the ground<br>
 `CollectItemsEvery` - Set the interval to which when the hoppers will collect. This option is in **seconds**! (e.g. Setting the interval to 5, will have set the collect setting to every 5 seconds)
 
-***
-
-### Sell Option
-
-MFHoppers has two sell options that you are able to choose from, these are the `builtIn` system, and `ShopGUI+`. 
-
-**NOTE**: You must have the ShopGUI+ plugin installed before setting this option. View the resource page on spigot (here)[https://www.spigotmc.org/resources/shopgui-1-7-1-15.6515/)
-
 ```
 CollectAlreadyDroppedItems: true 
 CollectItemsEvery: 3
 ```
+
+***
+
+### Sell Option
+
+MFHoppers has two sell options that you are able to choose from, these are the `builtIn` system, and `ShopGUI+`. Using ShopGUI+ will get all the sell prices from your configured shop. For more info configuring the `BuiltIn` system, [click here](#)!
+
+**NOTE**: You must have the ShopGUI+ plugin installed before setting this option. View the resource page on spigot [here](https://www.spigotmc.org/resources/shopgui-1-7-1-15.6515/)
+
 
