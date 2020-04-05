@@ -14,8 +14,8 @@ On an event of a server crash, having your data kept is something that is absolu
 
 ### Linked Containers
 
-`EnableLinkedContainerRenaming` - Set whether to allow linked containers to be renamed or not
-`LinkedContainer` - Set the Linked Container name
+`EnableLinkedContainerRenaming` - Set whether to allow linked containers to be renamed or not<br>
+`LinkedContainer` - Set the Linked Container name<br>
 `allowMultipleHoppersToLinkOneContainer` - Set to allow more than one hoppers to link to one container
 
 ```
@@ -49,7 +49,7 @@ If you are interested in suggesting a plugin to be supported, please visit our d
 ### Collections Settings
 Change options for Hoppers that collect (Crop, Mob, etc.)
 
-`CollectAlreadyDroppedItems` - Set whether to allow hoppers to collect items that were already on the ground
+`CollectAlreadyDroppedItems` - Set whether to allow hoppers to collect items that were already on the ground<br>
 `CollectItemsEvery` - Set the interval to which when the hoppers will collect. This option is in **seconds**! (e.g. Setting the interval to 5, will have set the collect setting to every 5 seconds)
 
 ***
