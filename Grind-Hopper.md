@@ -30,13 +30,13 @@
 
 **NOTE: THESE SETTINGS ARE OUTSIDE OF THE `hoppers:` SETTINGS!**
 
-`title` - Set the title of the inventory
-`name` - Set the name of item placeholder (the mob)
-`lore` - Set the lore of the item placeholder (the mob)
-`default-price` - Set the default prices of the mobs
-`prices` - Set the override of prices for specific mobs
-`mob-blacklist` - Set which mobs should be blacklisted from the convert GUI
-`shouldLevelResetAfterConvert` - Set whether the hopper level should reset after being converted
+`title` - Set the title of the inventory<br>
+`name` - Set the name of item placeholder (the mob)<br>
+`lore` - Set the lore of the item placeholder (the mob)<br>
+`default-price` - Set the default prices of the mobs<br>
+`prices` - Set the override of prices for specific mobs<br>
+`mob-blacklist` - Set which mobs should be blacklisted from the convert GUI<br>
+`shouldLevelResetAfterConvert` - Set whether the hopper level should reset after being converted<br>
 `allowConvertUpgradedHoppers` - Set whether upgraded hoppers can be converted
 
 
