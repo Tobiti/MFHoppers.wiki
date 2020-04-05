@@ -16,7 +16,8 @@ On an event of a server crash, having your data kept is something that is absolu
 ```
 EnableLinkedContainerRenaming: true
 LinkedContainer: "&7Linked &b%name%"
-allowMultipleHoppersToLinkOneContainer: false```
+allowMultipleHoppersToLinkOneContainer: false
+```
 
 ***
 
