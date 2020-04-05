@@ -29,7 +29,7 @@ MFHoppers supports WildStacker. WildStacker is an efficient stacking plugin in w
 **NOTE:** WildStacker is a premium plugin!
 
 For errors involved with WildStacker, contact them [here](https://discordapp.com/invite/2VZE3ZF) before contacting us.
-
+---
 #### ShopGUI+
 MFHoppers supports ShopGUI+ for a sell type, in your configuration, be sure to enable this option by setting the sellOption system to true.
 
