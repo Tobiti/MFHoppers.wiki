@@ -5,3 +5,7 @@ Hoppers:
   "nameOfHopper":
     ... (options, see below)
 ```
+
+***
+
+Display Settings
