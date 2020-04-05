@@ -8,4 +8,10 @@ Hoppers:
 
 ***
 
+**NOTE**: ALL OPTIONS BELOW THIS WILL GO UNDER "nameOfHopper", as seen in "Creating a Hopper"
+
+***
+
 ### Display Settings
+
+```
