@@ -8,4 +8,4 @@ Hoppers:
 
 ***
 
-Display Settings
+### Display Settings
