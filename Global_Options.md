@@ -26,4 +26,4 @@ allowMultipleHoppersToLinkOneContainer: false
 #### WildStacker
 MFHoppers supports WildStacker. WildStacker is an efficient stacking plugin in which is supported for when using all the hoppers.
 
-For errors involved with WildStacker, contact them (https://discordapp.com/invite/2VZE3ZF)[here] before contacting us.
+For errors involved with WildStacker, contact them [here](https://discordapp.com/invite/2VZE3ZF) before contacting us.
