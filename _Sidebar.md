@@ -16,7 +16,7 @@
   * [Collection Settings](/Tobiti/MFHoppers/wiki/Global-Options#collections-settings)
   * [Sell Options](/Tobiti/MFHoppers/wiki/Global-Options#sell-option)
 * [Hopper Options](/Tobiti/MFHoppers/wiki/Hopper-Options)
-  * [Name/Lore/Titles]()
+  * [Name/Lore/Titles](/Tobiti/MFHoppers/wiki/Hopper-Options#display-settings)
   * [Hopper Functionality Settings]()
   * [Linked Container Settings]()
   * [Sell Settings]()
