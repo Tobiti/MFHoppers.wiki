@@ -35,12 +35,12 @@
   * [Upgrades Inventory](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#upgrade-inventory)
 
 ### Usage
-* [Where to Place Hoppers]()
-* [Converting Grind Hoppers]()
-* [Linking Containers]()
-* [Upgrading Break Hoppers]()
-* [Commands]()
-* [Permissions]()
+* Hopper Usage
+  * [Where to Place Hoppers]()
+  * [Converting Grind Hoppers]()
+  * [Linking Containers]()
+  * [Upgrading Break Hoppers]()
+* [Commands and Permissions]()
 
 
 
