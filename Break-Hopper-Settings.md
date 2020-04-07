@@ -79,3 +79,30 @@ You are able to add any configuration of the [general hopper settings](/Tobiti/M
         price: 50000
         priceType: ECO
 ```
+
+### Upgrade Inventory
+**NOTE:** This is outside of the `Hoppers:` option!
+
+```
+UpgradeInventory:
+  title: "&3&lUPGRADE HOPPER"
+  infoItem:
+    name: "&b&lINFO"
+    material: PAPER
+    lore:
+      - "&b&l* &7Level: &b%lvl%"
+      - "&b&l* &7Type: &b%type%"
+      - "&b&l* &7Name: &b%name%"
+  filler_color: "CYAN"
+  upgradeItem:
+    material: DIAMOND_BLOCK
+    name: "&b&lUPGRADE"
+    lore:
+      - "&7Click to upgrade your hopper from level &b%lvl% &7to &b%nextlvl%"```
+
+`title` - Inventory Title<br>
+`name` - Display Name of Item<br>
+`material` - Material of the item<br>
+`lore` - Lore of the item`
+`filler_color` - The fill color the GUI
+
