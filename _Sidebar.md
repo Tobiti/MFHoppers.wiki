@@ -26,11 +26,11 @@
   * [Convert Settings](/Tobiti/MFHoppers/wiki/Grind-Hopper#convert-settings)
 * [Mob/Crop Hopper Settings](/Tobiti/MFHoppers/wiki/Mob-Crop-Hopper-Settings)
   * [Crops/Drops Settings](/Tobiti/MFHoppers/wiki/Mob-Crop-Hopper-Settings#cropsdrop-settings)
-* [Break Hopper Settings]()
-  * [Particle Settings]()
-  * [Break Settings]()
-  * [Collection Settings]()
-  * [Price Settings (For Upgradable Hoppers)]()
+* [Break Hopper Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings)
+  * [Particle Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#particle-settings)
+  * [Break Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#break-settings)
+  * [Collection Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#collection-settings)
+  * [Price Settings (For Upgradable Hoppers)](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#price-settings-upgrades)
 
 ### Usage
 * [Where to Place Hoppers]()
