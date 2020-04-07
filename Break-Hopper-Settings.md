@@ -48,7 +48,7 @@ This can be in a range, or a specific number
 ### Upgrade Settings
 With MFHoppers, there's a system where server owners can allow players to upgrade their hoppers.
 
-Simple, add `upgrades:` under a hopper with the Break type hopper.
+Simpily, add `upgrades:` under a hopper with the Break type hopper.
 
 ```
   "breakHopper":
@@ -61,3 +61,21 @@ Simple, add `upgrades:` under a hopper with the Break type hopper.
 You are able to add any configuration of the [general hopper settings](/Tobiti/MFHoppers/wiki/Hopper-Options) here
 
 ### Price Settings (Upgrades)
+
+`priceType` - Set the price type: `XP`, `ECO`, or `COMMAND` (Parse's Placeholder)
+`price` - Set Value for the Price
+
+```
+  "breakHopper":
+    upgrades:
+      "1":
+        price: 1000
+        priceType: COMMAND
+        pricePlaceholderValue: "%supermobcoins_mobcoins%" 
+      "2":
+        price: 500
+        priceType: XP
+      "3":
+        price: 50000
+        priceType: ECO
+```
