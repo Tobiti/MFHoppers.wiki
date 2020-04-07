@@ -19,6 +19,32 @@ View the particles list:
 
 ### Break Settings
 
+`breakEvery` - Break interval, seconds
+`collectDrops` - Set whether you want the hopper to collect drops instantly or not
+
+```
+  "breakHopper":
+    breakEvery: 3
+    collectDrops: true
+```
+
+
 ### Collection Settings
+
+`drops` - Set the drops for the hopper (aka: what the hopper will break and pickup) and the amount
+This can be in a range, or a specific number
+
+```
+  "breakHopper1":
+    drops:
+    # This will drop 3 diamonds each time a diamond ore is broken
+    - "DIAMOND_ORE:3"
+  "breakHopper2":
+    drops:
+    # This will drop between 2 - 4 diamonds each time a diamond ore is broken
+    - "DIAMOND_ORE:2-4"
+```
+
+### Upgrade Settings
 
 ### Price Settings (Upgrades)
