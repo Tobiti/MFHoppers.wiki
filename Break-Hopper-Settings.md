@@ -104,6 +104,6 @@ UpgradeInventory:
 `title` - Inventory Title<br>
 `name` - Display Name of Item<br>
 `material` - Material of the item<br>
-`lore` - Lore of the item`
+`lore` - Lore of the item<br>
 `filler_color` - The fill color the GUI
 
