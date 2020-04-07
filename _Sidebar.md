@@ -35,7 +35,7 @@
   * [Upgrades Inventory](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#upgrade-inventory)
 
 ### Usage
-* Hopper Usage
+* [Hopper Usage](/Tobiti/MFHoppers/wiki/Hopper-Usage)
   * [Where to Place Hoppers]()
   * [Converting Grind Hoppers]()
   * [Linking Containers]()
