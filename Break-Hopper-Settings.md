@@ -98,7 +98,8 @@ UpgradeInventory:
     material: DIAMOND_BLOCK
     name: "&b&lUPGRADE"
     lore:
-      - "&7Click to upgrade your hopper from level &b%lvl% &7to &b%nextlvl%"```
+      - "&7Click to upgrade your hopper from level &b%lvl% &7to &b%nextlvl%"
+```
 
 `title` - Inventory Title<br>
 `name` - Display Name of Item<br>
