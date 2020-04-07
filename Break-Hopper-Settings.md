@@ -46,5 +46,18 @@ This can be in a range, or a specific number
 ```
 
 ### Upgrade Settings
+With MFHoppers, there's a system where server owners can allow players to upgrade their hoppers.
+
+Simple, add `upgrades:` under a hopper with the Break type hopper.
+
+```
+  "breakHopper":
+    upgrades:
+      "1":
+        breakEvery: 8
+        limitPerChunk: -1
+```
+
+You are able to add any configuration of the [general hopper settings](/Tobiti/MFHoppers/wiki/Hopper-Options) here
 
 ### Price Settings (Upgrades)
