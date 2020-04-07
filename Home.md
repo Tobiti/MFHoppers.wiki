@@ -19,11 +19,9 @@ MFHoppers has discord ticket support made available to all users! We understand 
 
 To **join our discord**, please click [here](https://discord.gg/cKFZQ7s) and visit the `#support` channel!
 
-1. `MFHopper - General Support`:
-If you have questions about the plugin, setting it up, etc, please create a **MFHopper - General Report** ticket!
+1. `MFHopper`:
+If you have questions about the plugin, setting it up, find bugs, etc, please create a **MFHopper** ticket!
 
-2. `MFHopper - Bug Report`
-If you encountered a bug or issue while using the plugin, please create a **MFHopper - Bug Report** ticket!
 
 Please ensure that you have your server version and plugin version available when creating the ticket, this will ensure that our support members can give you the best support possible.
 
