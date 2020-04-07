@@ -19,7 +19,7 @@ View the particles list:
 
 ### Break Settings
 
-`breakEvery` - Break interval, seconds
+`breakEvery` - Break interval, seconds<br>
 `collectDrops` - Set whether you want the hopper to collect drops instantly or not
 
 ```
@@ -62,7 +62,7 @@ You are able to add any configuration of the [general hopper settings](/Tobiti/M
 
 ### Price Settings (Upgrades)
 
-`priceType` - Set the price type: `XP`, `ECO`, or `COMMAND` (Parse's Placeholder)
+`priceType` - Set the price type: `XP`, `ECO`, or `COMMAND` (Parse's Placeholder)<br>
 `price` - Set Value for the Price
 
 ```
