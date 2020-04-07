@@ -30,7 +30,9 @@
   * [Particle Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#particle-settings)
   * [Break Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#break-settings)
   * [Collection Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#collection-settings)
+  * [Upgrade Settings](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#upgrade-settings)
   * [Price Settings (For Upgradable Hoppers)](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#price-settings-upgrades)
+  * [Upgrades Inventory](/Tobiti/MFHoppers/wiki/Break-Hopper-Settings#upgrade-inventory)
 
 ### Usage
 * [Where to Place Hoppers]()
