@@ -12,14 +12,12 @@
 ```
 "cropHopper":
   type: crop
-  pickupNamedItems: true
   crops:
     - "CACTUS"
     - "SUGAR_CANE"
 "mobHopper":
   type: mob
-  pickupNamedItems: false
-  crops:
+  drops:
     - "ROTTEN_FLESH"
     - "SLIME_BALL"
 ```
