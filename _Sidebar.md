@@ -40,7 +40,7 @@
   * [Converting Grind Hoppers]()
   * [Linking Containers]()
   * [Upgrading Break Hoppers]()
-* [Commands and Permissions]()
+* [Commands and Permissions](/Tobiti/MFHoppers/wiki/Commands-and-Permissions)
 
 
 
