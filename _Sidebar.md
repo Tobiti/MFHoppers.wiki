@@ -37,7 +37,7 @@
 ### Usage
 * [Hopper Usage](/Tobiti/MFHoppers/wiki/Hopper-Usage)
   * [Where to Place Hoppers](/Tobiti/MFHoppers/wiki/Hopper-Usage#hopper-placing)
-  * [Converting Grind Hoppers](/Tobiti/MFHoppers/wiki/Hopper-Usage)
+  * [Converting Grind Hoppers](/Tobiti/MFHoppers/wiki/Hopper-Usage#converting-grind-hoppers)
   * [Linking Containers](/Tobiti/MFHoppers/wiki/Hopper-Usage)
   * [Upgrading Break Hoppers](/Tobiti/MFHoppers/wiki/Hopper-Usage)
 * [Commands and Permissions](/Tobiti/MFHoppers/wiki/Commands-and-Permissions)
