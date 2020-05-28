@@ -41,6 +41,6 @@
   * [Linking Containers](/Tobiti/MFHoppers/wiki/Hopper-Usage#linking-containers)
   * [Upgrading Break Hoppers](/Tobiti/MFHoppers/wiki/Hopper-Usage#upgrading-break-hoppers)
 * [Commands and Permissions](/Tobiti/MFHoppers/wiki/Commands-and-Permissions)
-
+* [Adding Hopper to ShopGui+](/Tobiti/MFHoppers/wiki/Adding-Hopper-To-Shop-Gui-Plus)
 
 
